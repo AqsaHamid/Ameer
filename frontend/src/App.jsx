@@ -3,16 +3,13 @@ import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
 import Footer from "./components/layout/Footer";
+import Contact from "./pages/Contact";
+import ContactCard from "./components/ui/ContactCard";
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
-    <>
-      <div>
-        <Footer/ >
-
-      </div>
-    </>
+    <div className="w-full min-h-screen bg-white">
+      <Contact />
+    </div>
   );
 }
 

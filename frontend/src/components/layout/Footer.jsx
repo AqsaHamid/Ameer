@@ -4,6 +4,7 @@ import { faMapMarkerAlt, faPhone, faEnvelope, faPalette} from '@fortawesome/free
 import { faInstagram, faFacebookF } from '@fortawesome/free-brands-svg-icons';
 import {faLocationDot } from '@fortawesome/free-solid-svg-icons';
 import { Link } from 'react-router-dom';
+import { social_icon_styles } from '../ui/iconStyles';
 
 // 1. Define your Style Constants at the top
 const STYLES = {
