@@ -1,0 +1,1 @@
+export const social_icon_styles = "text-xl cursor-pointer w-12 h12 rounded-lg bg-[#CE4B61]/20 flex items-center justify-center p-3 text-black transition-all duration-300 hover:bg-[#CE4B61] hover:text-white";
